@@ -4,6 +4,7 @@ Table of Contents:
 2. How to Build Application
 3. How to Run Application
 4. How to Run Tests
+5. H2 Database Console
 ***
 
 ## 1. Developer Software Requisites
@@ -80,3 +81,13 @@ This project is set up to automate the tests through a Chrome browser
 3. Right click RunEndToEndTests.java -> Run As -> JUnit Test
 
 A chrome browser will automatically open and be controlled automatically, please wait a while till it finishes running all the tests.
+
+## 5. H2 Database Console
+The backend application is connected to an embedded, in-memory (transient) H2 database. Everytime the backend is restarted, the data in the database is lost.
+
+##### To Run
+1. Run Back End (an H2 console is launched along with the backend)
+2. Visit: http://localhost:8080/h2
+3. Ensure database name is 'harmonia' & username is 'sa'
+4. Click 'Connect'
+You can now do manual queries here
