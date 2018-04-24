@@ -9,6 +9,7 @@ Table of Contents:
 ## 1. Developer Software Requisites
 ### Apache Maven
 https://maven.apache.org/install.html
+### Google Chrome browser (for E2E tests)
 
 ## 2. How to Build Application
 Clean target folder, download dependencies, run build processes (so far is just unit & integration tests)
@@ -25,39 +26,57 @@ Backend: http://localhost:8080
 
 Frontend: http://localhost:8090
 
-### From Terminal
+### 3.1. From Terminal
 Ways to run apart through maven plugin: https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-running-your-application.html
-#### Back End
+#### 3.1.1. Back End
 1. Open terminal
 2. Go to directory: /harmonia/harmonia-app-server
 3. Run command: `$ mvn spring-boot:run`
 
-#### Front End
+#### 3.1.2. Front End
 1. Open terminal
 2. Go to directory: /harmonia/harmonia-web-server
 3. Run command: `$ mvn spring-boot:run`
 
 Main user entry to application: **http://localhost:8090/home**
 
-### From Eclipse
-#### Back End
+### 3.2. From Eclipse
+#### 3.2.1. Back End
 1. Locate file harmonia-app-server/src/main/java/syed/shahza/harmonia/backend/HarmoniaApp.java
 2. Right click the file -> Run As -> Java Application
 
-#### Front End
+#### 3.2.2. Front End
 1. Locate file harmonia-web-server/src/main/java/syed/shahza/harmonia/frontend/HarmoniaWebApp.java
 2. Right click the file -> Run As -> Java Application
 
 ## 4. How to Run Tests
-### Unit & Integration
+### 4.1. Unit & Integration
 These all run at once as part of the maven build process:
 1. Open terminal
 2. Go to root directory: /harmonia
 3. Enter command: `$ mvn clean install`
 
-#### Running Individual from Eclipse
+#### 4.1.1. Running Individual from Eclipse
 1. Locate **/*Test.java file (i.e. any test class)
 2. Right click the file -> Run As -> JUnit Test
-### End to End
-#### From Terminal
-#### From Eclipse
+### 4.2. End to End
+This project is set up to automate the tests through a Chrome browser
+
+#### 4.2.1. From Eclipse
+***
+##### 1st Time Set Up
+1. Locate file harmonia-end-to-end-test/src/test/java/syed/shahza/harmonia/endtoend/test/RunEndToEndTests.java
+2. Right click file -> Run As -> Run configurations... -> Go to tab 'Arguments' -> copy and paste the below 2 lines of text into the 'VM arguments' box (ensure there's no trailing whitespaces)
+
+`-Dspring.profiles.active=chrome-local`
+
+`-Dwebdriver.chrome.driver=chromedriver.exe`
+
+3. Click 'Apply' -> Close -> (follow instructions below)
+
+***
+1. Run Back End
+2. Run Front End
+3. Right click RunEndToEndTests.java -> Run As -> JUnit Test
+
+A chrome browser will automatically open and be controlled automatically, please wait a while till it finishes running all the tests.
