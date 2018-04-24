@@ -7,9 +7,9 @@ Table of Contents:
 ***
 
 ## 1. Developer Software Requisites
-### Apache Maven
+* Apache Maven
 https://maven.apache.org/install.html
-### Google Chrome browser (for E2E tests)
+* Google Chrome browser (for E2E tests)
 
 ## 2. How to Build Application
 Clean target folder, download dependencies, run build processes (so far is just unit & integration tests)
