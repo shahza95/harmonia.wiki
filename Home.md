@@ -2,6 +2,10 @@
 Documentation
 ***
 
+## Developer Software Requisites
+### Apache Maven
+https://maven.apache.org/install.html
+
 ## How to Build Application
 Clean target folder, download dependencies, run build processes (so far is just unit & integration tests)
 1. Open terminal
@@ -11,14 +15,34 @@ Clean target folder, download dependencies, run build processes (so far is just 
 This is also possible from Eclipse's interface (right click parent project folder (harmonia) -> Run As -> Maven install)
 
 ## How to Run Application (locally)
+Spring boot deploys applications onto embedded Tomcat server. 
+
+Backend: http://localhost:8080
+
+Frontend: http://localhost:8090
+
 ### From Terminal
+Ways to run apart through maven plugin: https://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-running-your-application.html
 #### Back End
 1. Open terminal
 2. Go to directory: /harmonia/harmonia-app-server
+3. Run command: `$ mvn spring-boot:run`
+
 #### Front End
+1. Open terminal
+2. Go to directory: /harmonia/harmonia-web-server
+3. Run command: `$ mvn spring-boot:run`
+
+Main user entry to application: **http://localhost:8090/home**
+
 ### From Eclipse
 #### Back End
+1. Locate file harmonia-app-server/src/main/java/syed/shahza/harmonia/backend/HarmoniaApp.java
+2. Right click the file -> Run As -> Java Application
+
 #### Front End
+1. Locate file harmonia-web-server/src/main/java/syed/shahza/harmonia/frontend/HarmoniaWebApp.java
+2. Right click the file -> Run As -> Java Application
 
 ## How to Run Tests
 ### Unit & Integration
