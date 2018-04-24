@@ -50,7 +50,14 @@ Main user entry to application: **http://localhost:8090/home**
 
 ## 4. How to Run Tests
 ### Unit & Integration
+These all run at once as part of the maven build process:
+1. Open terminal
+2. Go to root directory: /harmonia
+3. Enter command: `$ mvn clean install`
+
 #### Running Individual from Eclipse
+1. Locate **/*Test.java file (i.e. any test class)
+2. Right click the file -> Run As -> JUnit Test
 ### End to End
 #### From Terminal
 #### From Eclipse
