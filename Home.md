@@ -6,6 +6,10 @@ Table of Contents:
 4. How to Run Tests
 5. H2 Database Console
 ***
+## Preface
+Full documentation on the endpoints and functionality is provided in the final report.
+
+The single available lecturer log in credentials are: username: 'user', password 'pass'.
 
 ## 1. Developer Software Requisites
 * Apache Maven
