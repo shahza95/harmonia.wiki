@@ -11,6 +11,8 @@ Full documentation on the endpoints and functionality is provided in the final r
 
 The single available lecturer log in credentials are: username: 'user', password 'pass'.
 
+To access the main functionality, make sure to create an 'active' lecture, i.e. set the date for today & make sure the current time falls in between the specified start & end times.
+
 ## 1. Developer Software Requisites
 * Apache Maven
 https://maven.apache.org/install.html
