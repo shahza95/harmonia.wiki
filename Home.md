@@ -13,7 +13,7 @@ The single available lecturer log in credentials are: username: '**user**', pass
 
 To access the main functionality, make sure to create an 'active' lecture, i.e. set the date for today & make sure the current time falls in between the specified start & end times.
 
-Use 'deploy' branch for creating war files to host on Amazon Elastic Beanstalk (https://aws.amazon.com/elasticbeanstalk/)
+Use 'deploy' branch for creating war files to host on cloud services, e.g. Amazon Elastic Beanstalk (https://aws.amazon.com/elasticbeanstalk/)
 
 ## 1. Developer Software Requisites
 * Apache Maven
